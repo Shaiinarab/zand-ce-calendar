@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101820">
+<meta name="description" content="تقویم شمسی و داده‌محور انجمن علمی مهندسی کامپیوتر SACE؛ رویدادها، بازه‌های پیشنهادی و سیاست زمان‌بندی قابل ویرایش.">
+<meta property="og:title" content="SACE Calendar — تقویم شمسی">
+<meta property="og:description" content="تقویم پویا و قابل به‌روزرسانی با داده JSON و پروتکل عامل‌ها.">
+<title>SACE Calendar · تقویم شمسی</title>
+<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg"><link rel="stylesheet" href="./assets/site.css">
+<script defer src="./assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوای اصلی</a>
+<header class="topbar">
+<a class="brand" href="./"><span class="mark">S</span><span><b>SACE CALENDAR</b><small>SCIENTIFIC ASSOCIATION OF COMPUTER ENGINEERING</small></span></a>
+<nav><a href="#calendar">تقویم</a><a href="#schedule">طرح برنامه</a><a href="#degrees">مسیر تحصیلی</a><a href="#agent">به‌روزرسانی داده</a><a class="repo" href="https://github.com/Shaiinarab/SACE-calendar">GitHub ↗</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+<div><p class="eyebrow">SOLAR HIJRI · DATA-DRIVEN · AGENT-READY</p>
+<h1>تقویم زنده‌ی<br><em>یادگیری و ساختن.</em></h1>
+<p class="lead">تقویم شمسی SACE برای نمایش رویدادهای قطعی، پیشنهادها، بازه‌های عدم برنامه‌ریزی و چرخه‌های آموزشی. تاریخ‌ها از یک فایل JSON می‌آیند؛ عامل‌ها می‌توانند آن را با حفظ سیاست‌ها به‌روزرسانی کنند.</p>
+<div class="hero-meta"><span id="todayLabel">تاریخ امروز در حال خواندن است…</span><span id="dataStatus">در حال بارگذاری داده…</span></div>
+<div class="actions"><a class="btn primary" href="#calendar">دیدن تقویم ↓</a><a class="btn" href="https://github.com/Shaiinarab/SACE-calendar/blob/main/calendar.json">داده اصلی JSON ↗</a></div>
+</div>
+<div class="hero-card"><div class="orbit"></div><div class="hero-stamp">SACE / 1405—1406</div><b>LEARN</b><span>PLAN WITH REAL CONSTRAINTS</span><div class="hero-line"></div><div class="hero-points"><span>01 · SHOWCASE</span><span>02 · BLACKOUT</span><span>03 · DEGREE PATHS</span></div></div>
+</section>
+<section class="policy-strip" id="policy">
+<div><span class="status proposed">سیاست زمان‌بندی</span><h2>از ۱۵ دی ۱۴۰۵ تا ۱۵ فروردین ۱۴۰۶</h2><p>هیچ فعالیت آموزشی/حضوری زمان‌بندی نمی‌شود. ۱۵ اسفند نقطه بازبینی است؛ شروع زودتر فقط پس از تصمیم انسانی.</p></div>
+<div class="policy-dates"><div><small>شروع عدم برنامه‌ریزی</small><b>۱۵ دی ۱۴۰۵</b><span>۵ ژانویه ۲۰۲۷</span></div><div><small>بازبینی سیاست</small><b>۱۵ اسفند ۱۴۰۵</b><span>۶ مارس ۲۰۲۷</span></div><div><small>شروع محافظه‌کارانه</small><b>۱۶ فروردین ۱۴۰۶</b><span>پس از نوروز</span></div></div>
+</section>
+<section class="section calendar-section" id="calendar">
+<div class="section-head"><div><p class="eyebrow">MONTH VIEW / SOLAR HIJRI</p><h2>تقویم شمسی</h2><p class="muted">ماه‌ها با تقویم هجری شمسی مرور می‌شوند. روزهای بازه ممنوع مشخص‌اند؛ رویدادهای پیشنهادی با تاریخ نامعلوم در فهرست جداگانه دیده می‌شوند.</p></div>
+<div class="month-controls"><button id="prevMonth" type="button" aria-label="ماه قبل">→</button><div><b id="monthTitle">—</b><small id="monthSub">—</small></div><button id="nextMonth" type="button" aria-label="ماه بعد">←</button></div></div>
+<div class="calendar-legend"><span><i class="confirmed-dot"></i>رویداد قطعی</span><span><i class="proposal-dot"></i>پیشنهادی</span><span><i class="blocked-dot"></i>عدم برنامه‌ریزی</span><span><i class="today-dot"></i>امروز</span></div>
+<div class="calendar-grid" id="calendarGrid" aria-live="polite">
+<div class="calendar-loading">در حال آماده‌سازی تقویم شمسی…</div>
+</div>
+<div class="selected-day" id="selectedDay" aria-live="polite"><b>یک روز را انتخاب کنید.</b><span>جزئیات همان روز در این قسمت نمایش داده می‌شود.</span></div>
+</section>
+<section class="section schedule" id="schedule">
+<div class="section-head"><div><p class="eyebrow">PROPOSED PROGRAMS / NOT CONFIRMED</p><h2>طرح برنامه‌های پیش‌رو</h2></div><p class="muted">موارد زیر هدف و پنجره پیشنهادی‌اند؛ تا تعیین مسئول، محل، ظرفیت، مدرس و تأیید، رویداد قطعی نیستند.</p></div>
+<div class="event-list" id="eventList"><p class="muted">در حال بارگذاری رویدادها…</p></div>
+</section>
+<section class="section degree-section" id="degrees">
+<div class="section-head"><div><p class="eyebrow">CURRICULUM → SPECIALIZATION</p><h2>از درس دانشگاهی تا گرایش ارشد</h2></div><p class="muted">معرفی رشته‌ها باید به برنامه مصوب و پذیرش واقعی همان سال متصل باشد؛ عنوان گرایش به‌تنهایی به معنای ارائه در همه دانشگاه‌ها نیست.</p></div>
+<div class="degree-grid">
+<article><small>UNDERGRADUATE / CS</small><h3>علوم کامپیوتر</h3><p>نقشه موضوعی عمومی: مبانی نظری، ریاضی گسسته، الگوریتم، محاسبات، سیستم و داده. چارت رسمی هر دانشگاه جداگانه بررسی می‌شود.</p><a href="https://github.com/Shaiinarab/SACE-calendar/blob/main/docs/degree-maps.md">نقشه رشته‌ها ↗</a></article>
+<article><small>UNDERGRADUATE / CE</small><h3>مهندسی کامپیوتر</h3><p>برنامه مصوب وزارت علوم مورخ ۱۰ تیر ۱۴۰۳؛ از پایه‌های ریاضی و برنامه‌نویسی تا سیستم، نرم‌افزار، امنیت، داده و پروژه.</p><a href="https://ilam-university-home.reza-mnp.chatgpt.site/documents/curricula/computer-bs-pdf.pdf">سند برنامه درسی ↗</a></article>
+<article><small>GRADUATE / CSE</small><h3>هشت حوزه کارشناسی ارشد</h3><p>نرم‌افزار، هوش مصنوعی، معماری، الگوریتم و محاسبات، شبکه، رایانش امن، علم داده و اینترنت اشیا.</p><a href="https://ilam-university-home.reza-mnp.chatgpt.site/documents/curricula/computer-grad-pdf.pdf">سند برنامه درسی ارشد ↗</a></article>
+</div>
+<p class="note">فهرست دانشگاه‌ها و ظرفیت‌های فعال باید سالانه از دفترچه رسمی سازمان سنجش و سایت همان دانشگاه بررسی شود. یک گرایش مصوب، به معنی پذیرش سالانه در همه دانشگاه‌ها نیست.</p>
+</section>
+<section class="section agents" id="agent">
+<div class="section-head"><div><p class="eyebrow">AGENT-READY DATA / HUMAN APPROVAL</p><h2>به‌روزرسانی تقویم توسط عامل‌ها</h2></div><p class="muted">فایل JSON منبع اصلی است. این ابزار فقط پیش‌نویس محلی می‌سازد و هیچ چیزی را خودکار در GitHub منتشر نمی‌کند.</p></div>
+<div class="agent-grid">
+<div class="agent-card"><h3>دریافت داده</h3><p>فایل canonical را بگیر یا نسخه محلی خودت را وارد کن.</p><button id="downloadCanonical" type="button">دانلود داده اصلی JSON</button><label class="file-button">واردکردن پیش‌نویس JSON<input id="importJson" type="file" accept=".json,application/json"></label><p class="small" id="importStatus">وضعیت: هنوز پیش‌نویسی وارد نشده است.</p></div>
+<div class="agent-card"><h3>خروجی پیش‌نویس</h3><p>پس از اصلاح داده محلی، فایل را خروجی بگیر و با Change Log و منبع در یک Pull Request بازبینی کن.</p><button class="primary-button" id="exportJson" type="button">خروجی گرفتن از پیش‌نویس</button><a href="https://github.com/Shaiinarab/SACE-calendar/blob/main/docs/agent-protocol.md">پروتکل عامل‌ها و چت‌بات‌ها ↗</a><p class="small">برای انتشار، تغییر باید در calendar.json مخزن اصلی commit شود.</p></div>
+</div>
+</section>
+</main>
+<footer><b>SACE CALENDAR</b><span>تقویم مستقل انجمن علمی مهندسی کامپیوتر</span><a href="https://github.com/Shaiinarab/SACE-calendar">مخزن GitHub ↗</a><small>رویداد پیشنهادی به معنی رزرو محل، بودجه، تأیید مدرس یا تصویب نهادی نیست.</small></footer>
+</body></html>
