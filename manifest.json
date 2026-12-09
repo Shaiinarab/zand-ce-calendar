@@ -1,0 +1,21 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-09",
+  "status": "draft-independent-calendar",
+  "identity": "SACE — Scientific Association of Computer Engineering",
+  "timezone": "Asia/Tehran",
+  "locale": "fa-IR",
+  "calendar": "Solar Hijri / Persian",
+  "canonical_data": "calendar.json",
+  "agent_update_protocol": "docs/agent-protocol.md",
+  "runtime_dependencies": [],
+  "capabilities": [
+    "dynamic-month-grid",
+    "blackout-period-overlay",
+    "event-proposal-list",
+    "json-import-export",
+    "local-draft-only",
+    "agent-friendly-canonical-data"
+  ],
+  "publication": "GitHub Pages via Actions"
+}
