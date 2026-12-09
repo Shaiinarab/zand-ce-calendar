@@ -16,6 +16,8 @@ jobs:
           set -eu
           for f in index.html README.md manifest.json calendar.json assets/site.css assets/app.js assets/favicon.svg docs/degree-maps.md docs/agent-protocol.md; do test -s "$f"; done
           python3 -m json.tool manifest.json >/dev/null
+      - name: Check JavaScript syntax
+        run: node --check assets/app.js
       - name: Validate calendar policy and event data
         run: |
           python3 - <<'PY'
