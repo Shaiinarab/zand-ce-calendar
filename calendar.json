@@ -264,7 +264,8 @@
         "pitch-deck",
         "decision-log",
         "technofan-editorial-status-confirmation",
-        "resource-and-permission-checklist"
+        "resource-and-permission-checklist",
+        "university-pitch-pack"
       ],
       "planning_window": {
         "start": "1405-09-28",
@@ -347,6 +348,12 @@
       "path": "https://github.com/Shaiinarab/zand-sace/blob/main/06-research/technofan.md",
       "url": "https://github.com/Shaiinarab/zand-sace/blob/main/06-research/technofan.md",
       "purpose": "طرح تحریریه، سیاست کیفیت، گردش‌کار نشر و تصمیم‌های باز TechnoFan."
+    },
+    {
+      "id": "sace-university-pitch-pack",
+      "path": "https://github.com/Shaiinarab/zand-sace/blob/main/06-research/university-pitch-pack.md",
+      "url": "https://github.com/Shaiinarab/zand-sace/blob/main/06-research/university-pitch-pack.md",
+      "purpose": "بسته ارائه و درخواست‌های متناسب با هر بخش دانشگاه."
     }
   ]
 }
