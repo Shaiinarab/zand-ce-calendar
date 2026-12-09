@@ -190,13 +190,15 @@
     list.innerHTML = events.map(function (event) {
       var when = event.date ? "تاریخ: " + event.date :
         event.window ? "پنجره پیشنهادی: " + event.window.start + " تا " + event.window.end :
+        event.planning_window ? "دوره برنامه‌ریزی: " + event.planning_window.start + " تا " + event.planning_window.end :
         event.available_after ? "زودتر از " + event.available_after + " برنامه‌ریزی نشود" :
         "بدون تاریخ";
       var topics = event.topics ? "<ul>" + event.topics.map(function (topic) {
         return "<li>" + escapeHtml(topic) + "</li>";
       }).join("") + "</ul>" : "";
       var sessions = event.sessions ? "<div class='session-list'>" + event.sessions.map(function (session) {
-        return "<div class='session'><b>روز " + toPersianDigits(session.day) + " · " +
+        var sessionWhen = session.date ? escapeHtml(session.date) : "روز " + toPersianDigits(session.day);
+        return "<div class='session'><b>" + sessionWhen + " · " +
           escapeHtml(session.title) + "</b><span>" +
           session.topics.map(escapeHtml).join(" · ") + "</span></div>";
       }).join("") + "</div>" : "";
