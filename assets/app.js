@@ -274,12 +274,20 @@
     URL.revokeObjectURL(url);
   }
 
+  function hasLocalDraft() {
+    try {
+      return Boolean(localStorage.getItem(storageKey));
+    } catch (error) {
+      return false;
+    }
+  }
+
   function refreshAll() {
     renderCalendar();
     renderEvents();
     document.getElementById("dataStatus").textContent =
       "داده نسخه " + data.schema_version +
-      (localStorage.getItem(storageKey) ? " · پیش‌نویس محلی فعال" : " · منبع canonical");
+      (hasLocalDraft() ? " · پیش‌نویس محلی فعال" : " · منبع canonical");
   }
 
   async function init() {
@@ -299,7 +307,8 @@
             "وضعیت: پیش‌نویس محلی بازیابی شد.";
         }
       } catch (error) {
-        localStorage.removeItem(storageKey);
+        document.getElementById("importStatus").textContent =
+          "وضعیت: ذخیره محلی در این مرورگر در دسترس نیست؛ تقویم اصلی همچنان قابل مشاهده است.";
       }
 
       var now = jalaliParts(new Date());
