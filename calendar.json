@@ -98,7 +98,18 @@
         "project-showcase-list",
         "schedule-approval"
       ],
-      "planning_rule_fa": "با کمتر از ۲۰ رایانه و تیم تسهیل‌گری کمتر از ۵ نفر، برنامه باید با نوبت‌بندی و ظرفیت گروهی اجرا شود؛ هدف ۱۰۰ نفر به‌صورت مجموع نوبت‌هاست، نه حضور هم‌زمان."
+      "planning_rule_fa": "با کمتر از ۲۰ رایانه و تیم تسهیل‌گری کمتر از ۵ نفر، برنامه باید با نوبت‌بندی و ظرفیت گروهی اجرا شود؛ هدف ۱۰۰ نفر به‌صورت مجموع نوبت‌هاست، نه حضور هم‌زمان.",
+      "planning_model": {
+        "participants_total_target": 100,
+        "simultaneous_capacity": "Not assumed. Limit each session to the minimum of confirmed seating, confirmed usable devices and 20 participants.",
+        "session_rotation": "Multiple small cohorts across three days; no assumption that all 100 participants attend simultaneously.",
+        "staff_limit": "fewer than 5 facilitators",
+        "venue": "unknown",
+        "device_limit": "fewer than 20 computers",
+        "budget": 0,
+        "format": "student-led, low-cost, hands-on where feasible, demo/simulation as fallback",
+        "approval_gate": "publish an exact date only after venue, seat capacity, device count, facilitators, exam-calendar and event authorization are confirmed"
+      }
     },
     {
       "id": "iranian-masters-specializations-intro",
@@ -159,18 +170,21 @@
       "checked_on": "2026-12-09"
     },
     {
-      "id": "masters-1405-sanjesh",
-      "title": "دفترچه انتخاب رشته کارشناسی ارشد ۱۴۰۵ — مرجع رسمی سالانه",
-      "url": "https://www.sanjesh.org/",
-      "type": "admissions",
-      "checked_on": "2026-12-09"
+      "id": "sanjesh-1405-selection-booklet",
+      "title": "دفترچه انتخاب رشته کارشناسی ارشد ناپیوسته ۱۴۰۵ — سازمان سنجش",
+      "url": "https://www8.sanjesh.org/download/1405/arshad/cs/NOTECSArshad1405_v1.pdf",
+      "type": "official-admissions-handbook",
+      "published_on": "1405-06-04",
+      "checked_on": "2026-12-09",
+      "note_fa": "مبنای بررسی کدرشته‌محل و ظرفیت چرخه ۱۴۰۵؛ برای ۱۴۰۶ باید نسخه جدید استفاده شود."
     },
     {
-      "id": "abu-1405-guide",
-      "title": "اطلاعیه پذیرش ۱۴۰۵ دانشگاه بین‌المللی اهل‌بیت (ع)",
-      "url": "https://abu.ac.ir/wp-content/uploads/2026/06/newregistrationfa1405.pdf",
-      "type": "university-admissions-example",
-      "checked_on": "2026-12-09"
+      "id": "shiraz-1405-offering-example",
+      "title": "گردآوری ظرفیت‌های کارشناسی ارشد مهندسی کامپیوتر دانشگاه شیراز",
+      "url": "https://www.konkurcomputer.ir/ظرفیت-مهندسی-کامپیوتر-دانشگاه-شیراز.html",
+      "type": "secondary-admissions-summary",
+      "checked_on": "2026-12-09",
+      "note_fa": "منبع ثانویه برای نقطه شروع بررسی محلی است؛ پیش از ارائه باید با دفترچه رسمی سازمان سنجش تطبیق داده شود."
     }
   ],
   "change_log": [
@@ -178,6 +192,32 @@
       "date": "2026-12-09",
       "actor": "initial-curation",
       "summary": "ایجاد تقویم پویا، پنجره پیشنهادی سه‌روزه، بازه عدم برنامه‌ریزی و چرخه معرفی گرایش‌های ارشد."
+    }
+  ],
+  "supporting_documents": [
+    {
+      "id": "three-day-showcase-plan",
+      "path": "docs/showcase-plan.md",
+      "url": "https://github.com/Shaiinarab/SACE-calendar/blob/main/docs/showcase-plan.md",
+      "purpose": "روزبه‌روز، ظرفیت، نقش‌ها، نوبت‌بندی و دروازه‌های تأیید برای نمایش سه‌روزه."
+    },
+    {
+      "id": "masters-specialization-intro",
+      "path": "docs/masters-specializations.md",
+      "url": "https://github.com/Shaiinarab/SACE-calendar/blob/main/docs/masters-specializations.md",
+      "purpose": "معرفی هشت گرایش مصوب و روش بررسی پذیرش واقعی دانشگاه‌ها در هر سال."
+    },
+    {
+      "id": "degree-map",
+      "path": "docs/degree-maps.md",
+      "url": "https://github.com/Shaiinarab/SACE-calendar/blob/main/docs/degree-maps.md",
+      "purpose": "تمایز علوم کامپیوتر و مهندسی کامپیوتر و نگاشت دروس به مسیرها."
+    },
+    {
+      "id": "agent-protocol",
+      "path": "docs/agent-protocol.md",
+      "url": "https://github.com/Shaiinarab/SACE-calendar/blob/main/docs/agent-protocol.md",
+      "purpose": "پروتکل ایمن به‌روزرسانی JSON توسط عامل‌ها و چت‌بات‌ها."
     }
   ]
 }
