@@ -50,8 +50,8 @@
       "status": "proposed-unconfirmed",
       "date": null,
       "window": {
-        "start": "1405-09-18",
-        "end": "1405-10-14"
+        "start": "1405-10-01",
+        "end": "1405-10-03"
       },
       "duration_days": 3,
       "description_fa": "معرفی مسیرهای تحصیلی، ارتباط درس‌های دانشگاهی با مهارت و پروژه، و آشنایی دانشجویان با مسیرهای مستقل SACE. تاریخ دقیق، سالن و سخنران هنوز تأیید نشده است.",
@@ -109,7 +109,8 @@
         "budget": 0,
         "format": "student-led, low-cost, hands-on where feasible, demo/simulation as fallback",
         "approval_gate": "publish an exact date only after venue, seat capacity, device count, facilitators, exam-calendar and event authorization are confirmed"
-      }
+      },
+      "window_note_fa": "نامزد پیشنهادی برای سه روز: ۱ تا ۳ دی ۱۴۰۵ (۲۲ تا ۲۴ دسامبر ۲۰۲۶). این بازه فقط در صورت تأیید محل، تقویم امتحانات، ظرفیت صندلی و دستگاه‌ها انتخاب می‌شود؛ تاریخ قطعی نیست."
     },
     {
       "id": "iranian-masters-specializations-intro",
