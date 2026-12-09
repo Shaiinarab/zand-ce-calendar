@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "calendar_id": "sace-academic-calendar",
+  "title": "SACE — تقویم برنامه‌ها و فعالیت‌ها",
+  "updated_at": "2026-12-09",
+  "timezone": "Asia/Tehran",
+  "locale": "fa-IR",
+  "identity": {
+    "short_name": "SACE",
+    "full_name": "Scientific Association of Computer Engineering",
+    "notice": "درگاه مستقل انجمن علمی مهندسی کامپیوتر؛ این تقویم نماینده مؤسسه یا انجمن دیگری نیست."
+  },
+  "policy": {
+    "default_status": "proposed-unconfirmed",
+    "do_not_assume": [
+      "venue",
+      "budget",
+      "equipment",
+      "presenters",
+      "approval",
+      "participant_capacity"
+    ],
+    "operating_constraints": {
+      "target_cumulative_participants_per_workshop": 100,
+      "available_computers": "under-20",
+      "facilitator_team": "under-5",
+      "budget": 0,
+      "venue": "unknown",
+      "iot_robotics_hardware": "partial"
+    },
+    "blackout_periods": [
+      {
+        "id": "winter-exam-and-nowruz-blackout",
+        "start": "1405-10-15",
+        "end": "1406-01-15",
+        "reason_fa": "بازه بدون برنامه: امتحانات، تعهدات دانشجویان و نوروز؛ در این بازه رویداد آموزشی/حضوری زمان‌بندی نمی‌شود."
+      }
+    ],
+    "review_checkpoint": "1405-12-15",
+    "optional_early_resume_after_review": "1405-12-16",
+    "conservative_resume_after": "1406-01-16",
+    "selected_resume_after": "1406-01-16",
+    "note_fa": "پیش‌فرض تقویم، عدم برنامه‌ریزی تا پایان ۱۵ فروردین ۱۴۰۶ است. در ۱۵ اسفند ۱۴۰۵ فقط وضعیت بازبینی می‌شود؛ آغاز زودتر از ۱۶ اسفند نیازمند تصمیم صریح و تأیید ظرفیت است."
+  },
+  "events": [
+    {
+      "id": "three-day-pathways-showcase",
+      "title": "سه‌روز نمایش مسیرهای علوم کامپیوتر و مهندسی کامپیوتر",
+      "type": "showcase",
+      "status": "proposed-unconfirmed",
+      "date": null,
+      "window": {
+        "start": "1405-09-18",
+        "end": "1405-10-14"
+      },
+      "duration_days": 3,
+      "description_fa": "معرفی مسیرهای تحصیلی، ارتباط درس‌های دانشگاهی با مهارت و پروژه، و آشنایی دانشجویان با مسیرهای مستقل SACE. تاریخ دقیق، سالن و سخنران هنوز تأیید نشده است.",
+      "sessions": [
+        {
+          "day": 1,
+          "title": "علوم کامپیوتر: مبانی تا حوزه‌های تخصصی",
+          "topics": [
+            "برنامه‌نویسی و تفکر محاسباتی",
+            "ریاضی گسسته، منطق و مبانی نظری",
+            "ساختمان داده و الگوریتم",
+            "سیستم‌عامل، شبکه و پایگاه داده",
+            "هوش مصنوعی، داده و پژوهش"
+          ],
+          "note": "این بخش نقشه موضوعی عمومی است؛ چارت درسی باید با برنامه مصوب دانشگاه محل تحصیل تطبیق داده شود."
+        },
+        {
+          "day": 2,
+          "title": "مهندسی کامپیوتر بر اساس برنامه درسی وزارت علوم",
+          "topics": [
+            "دروس پایه و تخصصی مهندسی کامپیوتر",
+            "برنامه‌نویسی، الگوریتم، ساختمان داده و پایگاه داده",
+            "منطق دیجیتال، معماری، سیستم‌عامل و شبکه",
+            "مهندسی نرم‌افزار، هوش مصنوعی، امنیت و داده",
+            "وب، موبایل، IoT، سیستم‌های نهفته و مهارت/پروژه"
+          ],
+          "note": "مبنای نمایش: برنامه درسی مصوب مهندسی کامپیوتر مورخ ۱۰ تیر ۱۴۰۳؛ چارت هر دانشگاه باید با نسخه اجرایی خودش تطبیق داده شود."
+        },
+        {
+          "day": 3,
+          "title": "نمایش مسیرها و تیم‌های دانشجویی",
+          "topics": [
+            "دموی پروژه‌های کوتاه و مسیرهای مستقل",
+            "اتصال دروس به مسیرهای تخصصی",
+            "انتخاب مسیر بر اساس علاقه و پیش‌نیاز",
+            "آشنایی با تیم‌های میان‌رشته‌ای و منتورینگ"
+          ],
+          "note": "نمایش خروجی واقعی، نه صرفاً اسلاید و فهرست ابزار."
+        }
+      ],
+      "requirements": [
+        "venue-confirmation",
+        "student-coordinators",
+        "project-showcase-list",
+        "schedule-approval"
+      ],
+      "planning_rule_fa": "با کمتر از ۲۰ رایانه و تیم تسهیل‌گری کمتر از ۵ نفر، برنامه باید با نوبت‌بندی و ظرفیت گروهی اجرا شود؛ هدف ۱۰۰ نفر به‌صورت مجموع نوبت‌هاست، نه حضور هم‌زمان."
+    },
+    {
+      "id": "iranian-masters-specializations-intro",
+      "title": "آشنایی با گرایش‌های کارشناسی ارشد مهندسی و علم کامپیوتر در ایران",
+      "type": "academic-guidance",
+      "status": "concept-after-blackout",
+      "date": null,
+      "available_after": "1406-01-16",
+      "duration_days": 1,
+      "description_fa": "معرفی تفاوت گرایش‌ها، پیش‌نیازها، نمونه پروژه/پژوهش و روش بررسی پذیرش هر دانشگاه؛ تاریخ و دانشگاه میزبان بعداً مشخص می‌شود.",
+      "topics": [
+        "مهندسی نرم‌افزار",
+        "هوش مصنوعی",
+        "معماری سیستم‌های کامپیوتری",
+        "الگوریتم‌ها و محاسبات",
+        "شبکه‌های کامپیوتری",
+        "رایانش امن",
+        "علم داده",
+        "اینترنت اشیا"
+      ],
+      "note_fa": "این هشت حوزه در برنامه درسی مصوب مهندسی و علم کامپیوتر آمده‌اند؛ ارائه فعال، ظرفیت و نام دقیق رشته در هر دانشگاه باید از دفترچه همان سال سازمان سنجش و صفحه رسمی دانشگاه کنترل شود.",
+      "requirements": [
+        "updated-sanjesh-handbook",
+        "university-offerings-confirmation",
+        "faculty-or-graduate-student-speakers"
+      ]
+    },
+    {
+      "id": "masters-programs-update-cycle",
+      "title": "به‌روزرسانی سالانه فهرست پذیرش کارشناسی ارشد",
+      "type": "maintenance",
+      "status": "recurring-concept",
+      "date": null,
+      "available_after": "1406-01-16",
+      "duration_days": 1,
+      "description_fa": "ثبت فقط برنامه‌هایی که در دفترچه رسمی پذیرش همان سال و وب‌سایت دانشگاه تأیید شده‌اند.",
+      "requirements": [
+        "official-national-handbook",
+        "official-university-page",
+        "last-checked-date",
+        "degree-name-and-capacity"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "ce-undergrad-ministry-1403",
+      "title": "برنامه درسی مصوب مهندسی کامپیوتر — ۱۰ تیر ۱۴۰۳",
+      "url": "https://ilam-university-home.reza-mnp.chatgpt.site/documents/curricula/computer-bs-pdf.pdf",
+      "type": "curriculum",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "cse-grad-ministry-1403",
+      "title": "برنامه درسی مصوب مهندسی و علم کامپیوتر — ۱۶ دی ۱۴۰۳",
+      "url": "https://ilam-university-home.reza-mnp.chatgpt.site/documents/curricula/computer-grad-pdf.pdf",
+      "type": "curriculum",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "masters-1405-sanjesh",
+      "title": "دفترچه انتخاب رشته کارشناسی ارشد ۱۴۰۵ — مرجع رسمی سالانه",
+      "url": "https://www.sanjesh.org/",
+      "type": "admissions",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "abu-1405-guide",
+      "title": "اطلاعیه پذیرش ۱۴۰۵ دانشگاه بین‌المللی اهل‌بیت (ع)",
+      "url": "https://abu.ac.ir/wp-content/uploads/2026/06/newregistrationfa1405.pdf",
+      "type": "university-admissions-example",
+      "checked_on": "2026-12-09"
+    }
+  ],
+  "change_log": [
+    {
+      "date": "2026-12-09",
+      "actor": "initial-curation",
+      "summary": "ایجاد تقویم پویا، پنجره پیشنهادی سه‌روزه، بازه عدم برنامه‌ریزی و چرخه معرفی گرایش‌های ارشد."
+    }
+  ]
+}
