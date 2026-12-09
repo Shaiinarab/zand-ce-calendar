@@ -1,0 +1,73 @@
+name: Validate SACE Calendar
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Validate required files and JSON
+        run: |
+          set -eu
+          for f in index.html README.md manifest.json calendar.json assets/site.css assets/app.js assets/favicon.svg docs/degree-maps.md docs/agent-protocol.md; do test -s "$f"; done
+          python3 -m json.tool manifest.json >/dev/null
+      - name: Validate calendar policy and event data
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          data=json.loads(Path("calendar.json").read_text(encoding="utf-8"))
+          assert data["schema_version"] == "1.0.0"
+          assert data["timezone"] == "Asia/Tehran"
+          periods=data["policy"]["blackout_periods"]
+          def valid_date(s):
+              assert isinstance(s,str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}",s), f"Invalid Solar Hijri date: {s}"
+              y,m,d=map(int,s.split("-"))
+              assert 1 <= m <= 12, s
+              max_day=31 if m <= 6 else 30 if m <= 11 else 30
+              assert 1 <= d <= max_day, s
+          for p in periods:
+              valid_date(p["start"]); valid_date(p["end"])
+              assert p["start"] <= p["end"]
+          events=data["events"]
+          ids=[e["id"] for e in events]
+          assert len(ids)==len(set(ids)), "Duplicate event IDs"
+          for e in events:
+              if e.get("date"):
+                  valid_date(e["date"])
+                  if e["status"]=="confirmed":
+                      assert all(e.get(k) for k in ("approved_by","approval_reference","confirmed_at")), f"Confirmed event lacks approval data: {e['id']}"
+                  assert not any(p["start"] <= e["date"] <= p["end"] for p in periods), f"Event falls in blackout: {e['id']}"
+              if e.get("window"):
+                  valid_date(e["window"]["start"]); valid_date(e["window"]["end"])
+                  assert e["window"]["start"] <= e["window"]["end"]
+                  assert not any(e["window"]["start"] <= p["end"] and e["window"]["end"] >= p["start"] for p in periods), f"Proposed window overlaps blackout: {e['id']}"
+          assert data["policy"]["review_checkpoint"]=="1405-12-15"
+          assert data["policy"]["selected_resume_after"]=="1406-01-16"
+          print(f"Calendar policy checks passed: {len(events)} events, {len(periods)} blackout periods.")
+          PY
+      - name: Validate HTML structure
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          class Check(HTMLParser):
+              def __init__(self):
+                  super().__init__(); self.ids=set(); self.duplicates=[]; self.has_grid=False; self.has_import=False
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if a.get("id"):
+                      if a["id"] in self.ids:self.duplicates.append(a["id"])
+                      self.ids.add(a["id"])
+                  if a.get("id")=="calendarGrid":self.has_grid=True
+                  if a.get("id")=="importJson":self.has_import=True
+          p=Check();p.feed(Path("index.html").read_text(encoding="utf-8"))
+          assert not p.duplicates,p.duplicates
+          assert p.has_grid and p.has_import
+          print("SACE Calendar HTML checks passed.")
+          PY
