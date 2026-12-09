@@ -22,7 +22,7 @@ jobs:
       - name: Validate source files
         run: |
           set -eu
-          for f in index.html README.md manifest.json calendar.json assets/site.css assets/app.js assets/favicon.svg docs/degree-maps.md docs/agent-protocol.md; do
+          for f in index.html README.md manifest.json calendar.json assets/site.css assets/app.js assets/favicon.svg docs/degree-maps.md docs/agent-protocol.md docs/showcase-plan.md docs/masters-specializations.md; do
             test -s "$f" || { echo "::error::Missing file: $f"; exit 1; }
           done
           python3 -m json.tool manifest.json >/dev/null
