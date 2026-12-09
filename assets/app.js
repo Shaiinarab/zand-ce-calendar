@@ -208,6 +208,7 @@
         escapeHtml(event.title) + "</h3><p>" +
         escapeHtml(event.description_fa || "") + "</p>" +
         topics + sessions +
+        (event.window_note_fa ? "<p class='note'>" + escapeHtml(event.window_note_fa) + "</p>" : "") +
         (event.note_fa ? "<p class='note'>" + escapeHtml(event.note_fa) + "</p>" : "") +
         (event.planning_rule_fa ? "<p class='note'>" + escapeHtml(event.planning_rule_fa) + "</p>" : "") +
         "</article>";
