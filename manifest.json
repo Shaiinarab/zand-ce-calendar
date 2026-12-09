@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "updated": "2026-12-09",
   "status": "draft-independent-calendar",
   "identity": "SACE — Scientific Association of Computer Engineering",
@@ -17,5 +17,18 @@
     "local-draft-only",
     "agent-friendly-canonical-data"
   ],
-  "publication": "GitHub Pages via Actions"
+  "publication": "GitHub Pages via Actions",
+  "supporting_documents": [
+    "docs/degree-maps.md",
+    "docs/showcase-plan.md",
+    "docs/masters-specializations.md",
+    "docs/agent-protocol.md"
+  ],
+  "calendar_policy": {
+    "blackout_start": "1405-10-15",
+    "blackout_end_inclusive": "1406-01-15",
+    "review_checkpoint": "1405-12-15",
+    "default_resume": "1406-01-16",
+    "early_resume_requires_human_approval": true
+  }
 }
