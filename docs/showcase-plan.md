@@ -85,10 +85,10 @@
 | خانواده درسی | مسیرهای تمرینی مرتبط |
 |---|---|
 | برنامه‌نویسی، الگوریتم و ساختمان داده | Software Engineering، CTF، Quant، RTD |
-| منطق دیجیتال، معماری و سیستم | Bootcraft، IoT، Robotics، RTD |
-| سیستم‌عامل و شبکه | Bootcraft، Networking، CTF، Cybersecurity |
+| منطق دیجیتال، معماری و سیستم | Linux، Windows، IoT، Robotics، RTD |
+| سیستم‌عامل و شبکه | Linux، Windows، Networking، CTF، Cybersecurity |
 | پایگاه داده و مهندسی نرم‌افزار | Software Engineering، FinTech، Cyberpsychology |
-| هوش مصنوعی و داده | Workshop Zero، Quant، RTD، Researcher |
+| هوش مصنوعی و داده | Everyday AI، Quant، RTD، Researcher |
 | امنیت و حریم خصوصی | CTF، Cybersecurity، Web3، Cyberpsychology |
 | پروژه و روش پژوهش | Researcher، RTD و همه پروژه‌های میان‌رشته‌ای |
 
@@ -101,8 +101,8 @@
 **پرسش روز:** بعد از آشنایی با دروس، چه چیزی می‌توان ساخت و در کدام تیم؟
 
 ### ایستگاه‌های پیشنهادی
-- هوش مصنوعی و ساخت ابزار (Workshop Zero).
-- سیستم، لینوکس و زیرساخت (Bootcraft).
+- هوش مصنوعی و ساخت ابزار (Everyday AI).
+- سیستم، لینوکس و زیرساخت (Linux و Windows).
 - نرم‌افزار، داده و مهندسی محصول.
 - امنیت و چالش‌های مجاز (CTF).
 - پژوهش و توسعه فناوری (RTD).

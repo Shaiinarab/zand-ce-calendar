@@ -62,10 +62,10 @@
 ## ۴. پیوند گرایش‌ها به مسیرهای SACE
 
 - **نرم‌افزار:** Software Engineering، RTD و پروژه‌های FinTech/Cyberpsychology.
-- **هوش مصنوعی:** Workshop Zero، Researcher، RTD و پروژه‌های داده.
-- **معماری سیستم:** Bootcraft، IoT، Robotics و پروژه‌های شبیه‌سازی.
+- **هوش مصنوعی:** Everyday AI، Researcher، RTD و پروژه‌های داده.
+- **معماری سیستم:** Linux، Windows، IoT، Robotics و پروژه‌های شبیه‌سازی.
 - **الگوریتم و محاسبات:** مسیرهای الگوریتم، Quant و پژوهش.
-- **شبکه:** Networking، Bootcraft و CTF.
+- **شبکه:** Networking، Linux و CTF.
 - **رایانش امن:** Cybersecurity، CTF، Web3 و پژوهش امنیتی.
 - **علم داده:** Quant، RTD، Researcher و FinTech.
 - **IoT:** IoT، Robotics، Networking و RTD.
