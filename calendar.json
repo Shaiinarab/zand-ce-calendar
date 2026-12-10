@@ -319,37 +319,37 @@
     {
       "id": "three-day-showcase-plan",
       "path": "docs/showcase-plan.md",
-      "url": "https://github.com/Shaiinarab/zand-ce-calendar/blob/main/docs/showcase-plan.md",
+      "url": "https://github.com/Shaiinarab/sace-calendar/blob/main/docs/showcase-plan.md",
       "purpose": "روزبه‌روز، ظرفیت، نقش‌ها، نوبت‌بندی و دروازه‌های تأیید برای نمایش سه‌روزه."
     },
     {
       "id": "masters-specialization-intro",
       "path": "docs/masters-specializations.md",
-      "url": "https://github.com/Shaiinarab/zand-ce-calendar/blob/main/docs/masters-specializations.md",
+      "url": "https://github.com/Shaiinarab/sace-calendar/blob/main/docs/masters-specializations.md",
       "purpose": "معرفی هشت گرایش مصوب و روش بررسی پذیرش واقعی دانشگاه‌ها در هر سال."
     },
     {
       "id": "degree-map",
       "path": "docs/degree-maps.md",
-      "url": "https://github.com/Shaiinarab/zand-ce-calendar/blob/main/docs/degree-maps.md",
+      "url": "https://github.com/Shaiinarab/sace-calendar/blob/main/docs/degree-maps.md",
       "purpose": "تمایز علوم کامپیوتر و مهندسی کامپیوتر و نگاشت دروس به مسیرها."
     },
     {
       "id": "agent-protocol",
       "path": "docs/agent-protocol.md",
-      "url": "https://github.com/Shaiinarab/zand-ce-calendar/blob/main/docs/agent-protocol.md",
+      "url": "https://github.com/Shaiinarab/sace-calendar/blob/main/docs/agent-protocol.md",
       "purpose": "پروتکل ایمن به‌روزرسانی JSON توسط عامل‌ها و چت‌بات‌ها."
     },
     {
       "id": "technofan-editorial-plan",
-      "path": "https://github.com/Shaiinarab/zand-ce-hub/blob/main/06-research/technofan.md",
-      "url": "https://github.com/Shaiinarab/zand-ce-hub/blob/main/06-research/technofan.md",
+      "path": "https://github.com/Shaiinarab/sace-hub/blob/main/06-research/technofan.md",
+      "url": "https://github.com/Shaiinarab/sace-hub/blob/main/06-research/technofan.md",
       "purpose": "طرح تحریریه، سیاست کیفیت، گردش‌کار نشر و تصمیم‌های باز TechnoFan."
     },
     {
       "id": "sace-university-pitch-pack",
-      "path": "https://github.com/Shaiinarab/zand-ce-hub/blob/main/06-research/university-pitch-pack.md",
-      "url": "https://github.com/Shaiinarab/zand-ce-hub/blob/main/06-research/university-pitch-pack.md",
+      "path": "https://github.com/Shaiinarab/sace-hub/blob/main/06-research/university-pitch-pack.md",
+      "url": "https://github.com/Shaiinarab/sace-hub/blob/main/06-research/university-pitch-pack.md",
       "purpose": "بسته ارائه و درخواست‌های متناسب با هر بخش دانشگاه."
     }
   ],
